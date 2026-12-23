@@ -1,4 +1,4 @@
-# The Curious Case of Mr. [Name]
+# The Curious Case of Mr. Rakesh
 
 A personalised birthday website designed as a digital keepsake, combining a vintage newspaper aesthetic with the charm of a detective journal. The website documents memories, personal stories, photographs and little details that celebrate a very special person.
 
